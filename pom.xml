@@ -4,6 +4,13 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>talend_routines</groupId>
 	<artifactId>talend_routines</artifactId>
+	<licenses>
+		<license>
+			<name>The Apache Software License, Version 2.0</name>
+			<url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+		</license>
+	</licenses>
+
 	<build>
 		<sourceDirectory>src</sourceDirectory>
 		<testSourceDirectory>src_test</testSourceDirectory>
